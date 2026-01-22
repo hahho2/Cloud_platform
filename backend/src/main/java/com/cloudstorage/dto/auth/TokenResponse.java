@@ -1,0 +1,6 @@
+package com.cloudstorage.dto.auth;
+
+public record TokenResponse(
+    String accessToken,
+    String refreshToken
+) {}
